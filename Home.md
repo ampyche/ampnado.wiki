@@ -15,4 +15,4 @@ python-mutagen (for music tags reading)
 FFmpeg (for music and movie transcoding)
 
 **## Screen Shots:**
-![](https://drive.google.com/file/d/0Bz-1vjr36iXqTFBxOURrMUg0S28/view?usp=sharing)
+< https://drive.google.com/file/d/0Bz-1vjr36iXqTFBxOURrMUg0S28/view?usp=sharing >
