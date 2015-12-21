@@ -3,14 +3,14 @@ Ampnado is database driven music/movie streaming server, written in python.  Amp
 Ampnado has been developed on Debian and Ubuntu, and deploys easily on the Raspberry Pi running Raspbian.  I'm sure Ampnado can run on other distribution, however I have not tested this.  Windows users your on your own, I haven't used Windows since the release of XP so...
 
 **Requirements:**
-You will need to install the following additional packages.
-Python3 (if not already installed, ampnado will not run on python2)
-pymongo (bindings to the database)
-mongodb (the database)
-python-tornado (asyn web server)
-python-PIL (for image processing)
-python-mutagen (for music tags reading)
-FFmpeg (for music and movie transcoding)
+1 You will need to install the following additional packages.
+2 Python3 (if not already installed, ampnado will not run on python2)
+3 pymongo (bindings to the database)
+4 mongodb (the database)
+5 python-tornado (asyn web server)
+6 python-PIL (for image processing)
+7 python-mutagen (for music tags reading)
+8 FFmpeg (for music and movie transcoding)
 
 **## Screen Shots:**
 
