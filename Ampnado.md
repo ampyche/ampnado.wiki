@@ -4,9 +4,9 @@ Ampnado has been developed on Debian and Ubuntu, and deploys easily on the Raspb
 
 **Requirements:**
 +You will need to install the following additional packages.
-+Python3 (if not already installed, ampnado will not run on python2)
-+pymongo (bindings to the database)
-+mongodb (the database)
+* Python3 (if not already installed, ampnado will not run on python2)
+* pymongo (bindings to the database)
+* mongodb (the database)
 +python-tornado (asyn web server)
 +python-PIL (for image processing)
 +python-mutagen (for music tags reading)
