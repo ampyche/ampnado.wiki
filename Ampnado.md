@@ -1,16 +1,17 @@
-Ampnado is database driven music/movie streaming server, written in python.  Ampnado is being developed to solve the problem of having a couple of TB's of mp3's and an unwillingness to pay $1000+ per year to host my mp3 collection in the cloud.  Ampnado is mainly intended for use on your home WiFi system, so you can listen to all those mp3's on your desktop, tablet or phones web browser.  If you are running a modern version of Chrome or FireFox, for example, there is no need to download any special app or program, just simply use the devices web browser. 
+## Warning Ampnado is my playground and I break it often and by no means is the code production ready.  This is where I learn new concepts, and experiment.
 
-Ampnado has been developed on Debian and Ubuntu, and deploys easily on the Raspberry Pi running Raspbian.  I'm sure Ampnado can run on other distribution, however I have not tested this.  Windows users your on your own, I haven't used Windows since the release of XP so...
+Ampnado is database driven music server, written in python.  Ampnado gets part of its name from the python Tornado web server that powers the Ampnado's backend.  MongoDB is used for data storage and JQuery and JQuery-Mobile power the frontend.
+
+Ampnado has been developed on Debian and Ubuntu, and deploys easily on the Raspberry Pi running Raspbian.
 
 **Requirements:**
 You will need to install the following additional packages.
-* Python3 (if not already installed, ampnado will not run on python2)
-* pymongo (bindings to the database)
-* mongodb (the database)
-* python-tornado (asyn web server)
-* python-PIL (for image processing)
-* python-mutagen (for music tags reading)
-* FFmpeg (for music and movie transcoding)
+* Python3
+* pymongo
+* mongodb
+* python-tornado
+* python-PIL or Pillow
+* python-mutagen
 
 **## Screen Shots:**
 
